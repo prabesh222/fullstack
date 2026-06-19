@@ -1,11 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prabesh Giri | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
- prabesh
+
+<header>
+  <h1>Prabesh Giri</h1>
+  <p>BSc (Hons) IT Student | Aspiring Developer</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="profile.jpeg" alt="Prabesh Giri">
+    </div>
+    <div class="about-text">
+      <h2>Hi, I'm Prabesh</h2>
+      <p>
+        I'm someone who enjoys building simple, functional software that actually works well. I like understanding how things run behind the scenes rather than just focusing on how they look. Whether it's a small web page or a console-based application, I try to write clean and logical code.
+      </p>
+      <p>
+        Right now, I'm learning and improving through hands-on practice. I mainly work with HTML, CSS, and JavaScript for web development, and I also use Python and C# to strengthen my problem-solving and application logic skills.
+      </p>
+      <a href="#contact" class="cta-btn">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-item"><span class="skill-icon">&lt;/&gt;</span><h3>HTML</h3><p>Structured markup for accessible web layouts and responsive interfaces.</p></div>
+    <div class="skill-item"><span class="skill-icon">#</span><h3>CSS</h3><p>UI styling with modern layouts, animations, and polished visual design.</p></div>
+    <div class="skill-item"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Interactive client-side logic and dynamic browser experiences.</p></div>
+    <div class="skill-item"><span class="skill-icon">⚛</span><h3>React</h3><p>Component-based interfaces and declarative state-driven applications.</p></div>
+    <div class="skill-item"><span class="skill-icon">🐘</span><h3>PHP</h3><p>Server-side scripting for web services, form handling, and backend workflows.</p></div>
+    <div class="skill-item"><span class="skill-icon">🐍</span><h3>Python</h3><p>Automation, data logic, and software development with readable, maintainable code.</p></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="education-grid">
+    <div class="card">
+      <h3>BSc (Hons) Information Technology</h3>
+      <p>University of Sunderland</p>
+      <p>2025 - Present</p>
+      <p>Cultivated a comprehensive, foundational master framework in programming fundamentals, algorithmic logic loops, and structured software development workflows.</p>
+    </div>
+    <div class="card">
+      <h3>+2 Computer Management</h3>
+      <p>Paramount</p>
+      <p>Completed</p>
+      <p>Focusing extensively on deep software development principles, containerization architectures, web technologies, and modern distributed computing infrastructures.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="project-card card">
+    <h3>Password Checking System</h3>
+    <p>
+      A console-based application built using C#. The system checks password strength and ensures secure input validation. This project helped me understand validation logic and user input handling.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact-grid">
+    <form id="contact-form" class="card">
+      <div class="contact-card">
+        <h3>Send a message</h3>
+        <p class="contact-note">Share your name, email, and the project concept or scope. I will get back to you as soon as possible.</p>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your full name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="prabeshgiri221@gmail.com" required>
+
+        <label for="project">Project / Scope / Concept</label>
+        <textarea id="project" name="project" placeholder="Tell me about your idea or the problem you want to solve" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </div>
+    </form>
+    <div class="contact-card card">
+      <h3>Contact Details</h3>
+      <p class="contact-note">For collaboration, project ideas, or feedback, reach out via email or GitHub.</p>
+      <p><strong>GitHub</strong><br><a href="https://github.com/prabesh222" target="_blank" rel="noreferrer">github.com/prabesh222</a></p>
+      <p><strong>Email</strong><br><a href="mailto:prabeshgiri221@gmail.com">prabeshgiri221@gmail.com</a></p>
+      <p class="contact-note">Message me with the project scope or concept you want to build.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Prabesh Giri</p>
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>

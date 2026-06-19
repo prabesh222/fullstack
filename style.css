@@ -1,0 +1,187 @@
+/* body{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    
+background-color: rgb(219, 189, 189);
+    display: flex;
+justify-content: space-between;
+    align-items: center;
+    gap: 8px; 
+    padding: 6px 20px;
+    box-shadow: 1px 1px 10px rgb(118, 116, 116)
+}
+.logo{
+    background-color: green;
+    height: 40px;
+    width:40px;
+    border-radius: 100%;
+    font-size: 8px;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    color: rgb(58, 56, 56);
+   
+}
+.menu{
+ 
+margin-left: auto; 
+    display: flex;
+    gap: 16px;
+
+}
+.menu a{
+    font-size: 16px;
+    color:black;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all .5s linear;
+
+}
+.menu a:hover{
+    color:red;
+    font-size:12px;
+}
+.banner{
+ height: 500px;
+    width: 200px;
+    float: left;
+    margin: 20px;
+}
+.banner img{
+ width:300px;
+    border-radius: 5%;
+    
+}
+.box{
+    display: flex;
+    justify-content: first baseline;
+}
+
+.background{
+    
+    height:600px;
+    width:300px;
+    background-image: url("C:\Users\LENOVO\Downloads\fullstack image.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+@media(max-width:480px){
+    body{
+        background-color: red;
+    }
+    .logo{
+        height:40px;
+        width:40px;
+        font-size: 14px;
+    }
+    .menu{
+        display: none;
+    }
+    .menuicon{
+        display:block;
+    }
+    .menu_icon svg{
+        color:red;
+    }
+} */
+.form-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px 0 0 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-box {
+  background: #4b49ac;
+  color: rgba(255, 255, 255, 0.8);
+  border-radius: 0 12px 12px 0;
+}
+
+.contact-box h2 {
+  color: #ffffff;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 0;
+  width: 100%;
+  max-width: 1000px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: rgba(51, 51, 51, 0.5);
+  font-size: 20px;
+  padding-left: 10px;
+  color: black;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid transparent;
+  background: rgba(0, 0, 0, 0.05);
+  color: rgba(51, 51, 51, 0.7);
+  border-radius: 6px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.contact-box input,
+.contact-box select {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+  border: 1px solid transparent;
+}
+
+input::placeholder {
+  color: rgba(51, 51, 51, 0.4);
+}
+
+.contact-box input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  flex: 1;
+}
+
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.checkbox-row input {
+  cursor: pointer;
+  width: auto;
+}
+
+.register-badge {
+  align-self: center;
+  background: #fff;
+  color: #4b49ac;
+  padding: 15px 45px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 10px;
+}
